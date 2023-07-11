@@ -1,3 +1,4 @@
 - [오픈 API 누구나 사용할 수 있는 지도](https://www.vworld.kr/dev/v4api.do)
+- [공공데이터 포털](https://www.data.go.kr/)
 - [보건의료데이터](https://opendata.hira.or.kr/home.do)
 - [식약청 데이터 포털](https://data.mfds.go.kr/)
