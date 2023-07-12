@@ -2,3 +2,4 @@
 - [공공데이터 포털](https://www.data.go.kr/)
 - [보건의료데이터](https://opendata.hira.or.kr/home.do)
 - [식약청 데이터 포털](https://data.mfds.go.kr/)
+- [tradingeconomics](https://ko.tradingeconomics.com/countries)
