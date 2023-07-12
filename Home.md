@@ -8,6 +8,7 @@
 - [(OpenAPI)우수기관병원평가정보서비스](https://www.data.go.kr/data/15094089/openapi.do) 
 - [(OpenAPI)병원평가정보서비스](https://www.data.go.kr/data/15094093/openapi.do)
 - [폐영상 공유 - osicild.org](https://www.osicild.org/dr-about.html)
+- [제약산업정보포털](https://www.khidi.or.kr/epharmakorea)
 
 ### 영상
 - [google knowyourdata](https://knowyourdata.withgoogle.com/)
