@@ -15,6 +15,11 @@
 - [객체검출/분할 20 classes](http://host.robots.ox.ac.uk/pascal/VOC/) : [다운로드 받는 법](https://goodwoong.tistory.com/98)
 - [객체검출/분할 2 class - pets](https://www.robots.ox.ac.uk/~vgg/data/pets/)
 
+### 공개 데이터셋 목록 
+  - https://kbig.kr/portal/kbig/datacube.page
+  - https://zdataset.com/
+  - https://bdp.kt.co.kr/ : KT통신 빅데이터 플랫폼(유,무료)
+
 ### 유용한 자료 사이트
 - [전체]
     - 서울시 열린데이터 광장 : http://data.seoul.go.kr/
