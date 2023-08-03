@@ -45,4 +45,6 @@
 - [기타]
     - 데이터 스토어 : https://www.datastore.or.kr/
     - SKT 빅데이터 허브 : https://www.bigdatahub.co.kr/
+- [해외]
+    - California Open Data : https://data.ca.gov
 
