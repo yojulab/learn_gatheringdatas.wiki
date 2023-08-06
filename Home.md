@@ -1,50 +1,22 @@
-### 기본 
-- 법정동코드 : [(OpenAPI)행정안전부_행정표준코드](https://www.data.go.kr/data/15077871/openapi.do), [코드목록조회](https://www.code.go.kr/stdcode/regCodeL.do)
-- 날씨 : [openweathermap-API](https://openweathermap.org/), [기상 개방 포털](https://data.kma.go.kr/)
+### Data 구조
+- 정형 데이터 + 비정형 데이터 
+- DIKW 피라미드 도식화 (Data / Information / Knowledge / wisdom)
 
-### 영상
-- [google knowyourdata](https://knowyourdata.withgoogle.com/)
-- [객체검출/분할 20 classes](http://host.robots.ox.ac.uk/pascal/VOC/) : [다운로드 받는 법](https://goodwoong.tistory.com/98)
-- [객체검출/분할 2 class - pets](https://www.robots.ox.ac.uk/~vgg/data/pets/)
+|구성 | 설명 | 
+| -- | -- |
+| Data | 객관적 사실 / 순수한 수치 및 기호 / 가공 없는 상태
+| Information | 가공 및 처리 / 데이터 간의 연관관계가 규명 되어 있는 상태 |
+|Knowledge | 정보를 기반으로 찾아낸 규칙/ 정보로부터 일반화 된 결과물 |
+| Wisdom | 상황이나 맥락에 적용할 수 있는 요소 / Insight |
 
-### 공개 데이터셋 목록 
-  - https://kbig.kr/portal/kbig/datacube.page
-  - https://zdataset.com/
-  - https://bdp.kt.co.kr/ : KT통신 빅데이터 플랫폼(유,무료)
+- Big Data 특징 (7V) / 3V (Volume + Variety + Velocity)
 
-### 유용한 자료 사이트
-- [전체]
-    - 서울시 열린데이터 광장 : http://data.seoul.go.kr/
-- [행정]
-    - 주민등록 인구통계 : http://27.101.213.4/
-    - 지방행정 데이터 : http://localdata.kr/
-- [지도]
-    - 국가 공간정보 포털 : http://www.nsdi.go.kr/
-- [건축]
-    - 건축데이터 민간 개방 시스템 : http://open.eais.go.kr/
-    - 국가공간정보포털 : http://data.nsdi.go.kr/dataset
-    - 등기정보광장 : https://data.iros.go.kr/
-- [관광]
-    - TourAPI : [http://api.visitkorea.or.kr/](http://api.visitkorea.or.kr/)
-- [농림]
-    - [[농림축산부 : ](http://www.mafra.go.kr/mafra/322/subview.do)http://www.mafra.go.kr/mafra/322/subview.do](http://www.mafra.go.kr/mafra/322/subview.do)
-- [금융]
-    - 금융빅데이터 개방 시스템 : https://credb.kcredit.or.kr/
-    - 금융데이터 거래소 : [https://www.findatamall.or.kr/](https://www.findatamall.or.kr/fsec/main/main.do?cmnx=1)
-- [치안]
-    - 경찰청 공공 데이터 개방 : https://www.police.go.kr/portal/main/contents.do?menuNo=200527
-- [문화]
-    - 문화 데이터 광장 : https://www.culture.go.kr/data/
-- [복지]
-    - 보건복지 데이터 포털 : https://data.kihasa.re.kr/
-- [교통]
-    - 국가 교통 DB : [https://www.ktdb.go.k/](https://www.ktdb.go.k/)
-    - 교통사고 분석 시스템 : http://taas.koroad.or.kr/
-- [전기]
-    - 전력데이터 개발 포털시스템 : https://bigdata.kepco.co.kr/
-- [기타]
-    - 데이터 스토어 : https://www.datastore.or.kr/
-    - SKT 빅데이터 허브 : https://www.bigdatahub.co.kr/
-- [해외]
-    - California Open Data : https://data.ca.gov
-
+| 특징 | 설명 |
+| -- | -- |
+|규모 (Volume)|빅데이터 규모 / 데이터 사이즈 / 크기와 관련한 IT 기술|
+|다양성 (Variety)|정형데이터 + 비정형 데이터 + 반정형 데이터|
+|속도 (Velocity)|데이터 수집 분석 활용에서 처리속도 / 스트리밍 / IOT|
+|신뢰성 (Veracity)|데이터 전처리 (Noise)|
+|가치 (Value)| 데이터로부터 얻는 Insight|
+|정확성 (Validity)|데이터가 갖는 정확성 및 유효성|
+|휘발성 (Volatility)|데이터가 수집되어 있는 기간|
