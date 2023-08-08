@@ -34,4 +34,4 @@
 |--|--|--|--|
 | | |문자형(Character)|수치형(Numeric)|
 |Input (X)|문자형(Character)|Chi-square |t-test, 분산 분석|
-| | |수치형(Numeric)|Logistic regression|상관분석, 회귀분석|
+| |수치형(Numeric)|Logistic regression|상관분석, 회귀분석|
