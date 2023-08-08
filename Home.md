@@ -30,8 +30,8 @@
 |범주형|명목형|데이터 간 크기와 순서가 존재하지 않는 자료|
 ||순서형|특정 기준에 따라 순서의 의미를 갖는 자료|
 #### 타입별 검증
-|--|Output (Y)|--|
-|--|--|--|
-|--|문자형(Character)|수치형(Numeric)|
+| | |Output (Y)| |
+|--|--|--|--|
+| | |문자형(Character)|수치형(Numeric)|
 |Input (X)|문자형(Character)|Chi-square |t-test, 분산 분석|
-|--|수치형(Numeric)|Logistic regression|상관분석, 회귀분석|
+| | |수치형(Numeric)|Logistic regression|상관분석, 회귀분석|
