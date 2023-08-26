@@ -1,3 +1,4 @@
+- [질병분류기호](https://www.kcdcode.kr/browse/contents/0)
 - [의료 코드 조회](https://opendata.hira.or.kr/op/opc/selectColumnCodeList.do)
 - [(OpenAPI)건강보험심사평가원_병원정보서비스](https://www.data.go.kr/data/15001698/openapi.do)
 - [(OpenAPI)우수기관병원평가정보서비스](https://www.data.go.kr/data/15094089/openapi.do) 
