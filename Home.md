@@ -2,7 +2,7 @@
 - 정형 데이터 + 비정형 데이터 
 ![https://blog.naver.com/data_station/222493237460](https://github.com/yojulab/learn_datasets/blob/main/docs/images/sortofdatasets.png)
 
-#### DIKW 피라미드 도식화 (Data / Information / Knowledge / wisdom)
+#### DIKW (Data / Information / Knowledge / wisdom)
 |구성 | 설명 | 
 | -- | -- |
 | Data | 객관적 사실 / 순수한 수치 및 기호 / 가공 없는 상태
