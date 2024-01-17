@@ -1,7 +1,4 @@
-### Data 구조
-- 정형 데이터 + 비정형 데이터 
-![https://blog.naver.com/data_station/222493237460](https://github.com/yojulab/learn_datasets/blob/main/docs/images/sortofdatasets.png)
-
+### [Data 수집 관점별 종류](https://drive.mindmup.com/map/1TeCM7jbFtDZtMjcuc_bUcBXsa21ppjXh) : 정형 데이터 + 비정형 데이터 
 #### DIKW (Data / Information / Knowledge / wisdom)
 |구성 | 설명 | 
 | -- | -- |
