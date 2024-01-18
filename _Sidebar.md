@@ -5,6 +5,7 @@
 - insomnia : https://insomnia.rest/
 
 ### Datasets
+- [other refer](https://support.heartcount.io/community/learning/sample-dataset-sites)
 #### 해외 
 - Kaggle: https://www.kaggle.com/datasets
 - Google Dataset Search: https://toolbox.google.com/datasetsearch
