@@ -1,4 +1,13 @@
+
+
+
+
+
+
 #### [mindmap-Data 수집 관점별 종류](https://drive.google.com/file/d/1TeCM7jbFtDZtMjcuc_bUcBXsa21ppjXh/view?usp=sharing) : 정형 데이터 + 비정형 데이터 
+#### [mindmap-데이터 수집 대상 종류별](https://drive.google.com/file/d/1Lr5Qfm2ZH1yl-8XC6tZPrH5S-7fEMUA2/view?usp=sharing)
+- [데이터 수집과 빅데이터 특징](https://ciavpszv.gensparkspace.com/)
+
 #### DIKW (Data / Information / Knowledge / wisdom)
 |구성 | 설명 | 
 | -- | -- |
@@ -26,3 +35,11 @@
 ||연속형| 모든 구간의 값을 가질 수 있는 숫자 자료|
 |범주형|명목형|데이터 간 크기와 순서가 존재하지 않는 자료|
 ||순서형|특정 기준에 따라 순서의 의미를 갖는 자료|
+
+### 정보수집 시 고려사항
+- 공신력 있는 다양한 기관 객관적 정보를 수집
+  + 의견 아닌 사실 필요
+- 정보수집이 가능한 분야와 범위를 확인
+  + 개인 정보 침해 여부
+  + 수요 비용 범위 검토 
+
