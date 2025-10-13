@@ -1,12 +1,7 @@
-
-
-
-
-
+- [데이터 수집과 빅데이터 특징](https://ciavpszv.gensparkspace.com/)
 
 #### [mindmap-Data 수집 관점별 종류](https://drive.google.com/file/d/1TeCM7jbFtDZtMjcuc_bUcBXsa21ppjXh/view?usp=sharing) : 정형 데이터 + 비정형 데이터 
 #### [mindmap-데이터 수집 대상 종류별](https://drive.google.com/file/d/1Lr5Qfm2ZH1yl-8XC6tZPrH5S-7fEMUA2/view?usp=sharing)
-- [데이터 수집과 빅데이터 특징](https://ciavpszv.gensparkspace.com/)
 
 #### DIKW (Data / Information / Knowledge / wisdom)
 |구성 | 설명 | 
