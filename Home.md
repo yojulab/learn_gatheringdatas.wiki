@@ -1,4 +1,4 @@
-#### [mindmap-Data 수집 관점별 종류](https://drive.mindmup.com/map/1TeCM7jbFtDZtMjcuc_bUcBXsa21ppjXh) : 정형 데이터 + 비정형 데이터 
+#### [mindmap-Data 수집 관점별 종류](https://drive.google.com/file/d/1TeCM7jbFtDZtMjcuc_bUcBXsa21ppjXh/view?usp=sharing) : 정형 데이터 + 비정형 데이터 
 #### DIKW (Data / Information / Knowledge / wisdom)
 |구성 | 설명 | 
 | -- | -- |
