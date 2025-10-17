@@ -1,4 +1,4 @@
-- API(Application Programming Interface) : 특정 프로그램을 만들기 위해 제공되는 모듈, [만든 이유](https://docs.google.com/presentation/d/1H_TQ0BY96j90eTCd1sURvCP7_QvCb56ZdYgln6oG3Ak/edit#slide=id.p)
+- API(Application Programming Interface) : 특정 프로그램을 만들기 위해 제공되는 모듈, [me-RestAPI생긴이유](https://docs.google.com/presentation/d/1H_TQ0BY96j90eTCd1sURvCP7_QvCb56ZdYgln6oG3Ak/edit#slide=id.p)
 ### Open API: 누구나 사용할 수 있도록 공개된 API
 ![https://medium.com/@holly.harnack/my-experience-with-learning-restful-api-2198f2d6e1b](https://miro.medium.com/v2/resize:fit:590/1*TJ0moenk4v9Lr8_Xp192rw.png)
 
